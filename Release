@@ -1,0 +1,8 @@
+Origin: Hariboo
+Label: Hariboo's Repo for iOS < 5.0.1
+Suite: stable
+Version: 1.0
+Codename: ios5
+Architectures: iphoneos-arm
+Components: main
+Description: Kho Tweak iOS cua Hariboo tranh bi loi SSL 9800 cho cac thiet bi ios < 5.0.1
